@@ -3,6 +3,8 @@ description: This is a personal GitHub Pages site for nil0ka.
 baseurl: ""
 url: "https://nil0ka.github.io"
 theme: minima
+twitter_username: nil0ka
+github_username: nil0ka
 markdown: kramdown
 plugins:
   - jekyll-feed
